@@ -1,0 +1,17 @@
+{
+  "model": "DT_balanced_depth8_leaf10",
+  "threshold": 0.52,
+  "min_recall_constraint": 0.6,
+  "target_col": "Default",
+  "random_state": 42,
+  "metrics": {
+    "model": "DT_balanced_depth8_leaf10",
+    "threshold": 0.52,
+    "accuracy": 0.703367926375563,
+    "precision": 0.2226167549350024,
+    "recall": 0.6236722306525038,
+    "f1_score": 0.32811460504723466,
+    "roc_auc": 0.7244651432799182,
+    "pr_auc": 0.2820177579507136
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model": "GaussianNB_threshold",
+  "threshold": 0.2,
+  "min_recall_constraint": 0.3,
+  "target_col": "Default",
+  "random_state": 42,
+  "metrics": {
+    "model": "GaussianNB_threshold",
+    "accuracy": 0.8081261014294107,
+    "precision": 0.2929779490473132,
+    "recall": 0.4614736132186815,
+    "f1_score": 0.3584102664833366,
+    "roc_auc": 0.7455478806917581,
+    "pr_auc": 0.3011818775221123,
+    "threshold": 0.2
+  }
+}

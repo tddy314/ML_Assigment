@@ -1,0 +1,25 @@
+{
+  "undersampling_ratio_0_to_1": 2,
+  "best_undersampling_threshold": -0.1,
+  "best_undersampling_metrics": {
+    "model": "LinearSVM_undersample_2to1_threshold",
+    "threshold": -0.1,
+    "accuracy": 0.786875,
+    "precision": 0.2683582089552239,
+    "recall": 0.4838536060279871,
+    "f1_score": 0.34523809523809523,
+    "roc_auc": 0.7343295185736431,
+    "pr_auc": 0.29129162666226516
+  },
+  "best_smote_threshold": 0.3,
+  "best_smote_metrics": {
+    "model": "LinearSVM_SMOTE_threshold",
+    "threshold": 0.3,
+    "accuracy": 0.8200625,
+    "precision": 0.2994106090373281,
+    "recall": 0.4101184068891281,
+    "f1_score": 0.3461276402452873,
+    "roc_auc": 0.7342636024977474,
+    "pr_auc": 0.2906152696844756
+  }
+}

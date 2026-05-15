@@ -1,0 +1,17 @@
+{
+  "model": "LogReg_undersample_2to1_threshold",
+  "threshold": 0.44,
+  "min_recall_constraint": 0.3,
+  "target_col": "Default",
+  "random_state": 42,
+  "metrics": {
+    "model": "LogReg_undersample_2to1_threshold",
+    "accuracy": 0.7875660857646368,
+    "precision": 0.280289492494639,
+    "recall": 0.5289158657899173,
+    "f1_score": 0.36640775565029493,
+    "roc_auc": 0.753174014365167,
+    "pr_auc": 0.31097078848063897,
+    "threshold": 0.44
+  }
+}

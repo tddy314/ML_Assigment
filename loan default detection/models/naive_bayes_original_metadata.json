@@ -1,0 +1,9 @@
+{
+  "model": "GaussianNB_original",
+  "target_col": "Default",
+  "random_state": 42,
+  "test_size": 0.2,
+  "dropped_columns": [
+    "LoanID"
+  ]
+}

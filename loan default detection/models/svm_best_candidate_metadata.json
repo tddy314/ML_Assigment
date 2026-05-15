@@ -1,0 +1,18 @@
+{
+  "model": "LinearSVM_baseline_threshold",
+  "threshold": -0.6,
+  "min_recall_constraint": 0.3,
+  "target_col": "Default",
+  "random_state": 42,
+  "sample_size": 80000,
+  "metrics": {
+    "model": "LinearSVM_baseline_threshold",
+    "accuracy": 0.7945,
+    "precision": 0.27600250626566414,
+    "recall": 0.47416576964477936,
+    "f1_score": 0.3489108910891089,
+    "roc_auc": 0.7342741064451764,
+    "pr_auc": 0.29194610113032915,
+    "threshold": -0.6
+  }
+}

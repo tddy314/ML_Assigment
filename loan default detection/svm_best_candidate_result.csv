@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,roc_auc,pr_auc,threshold
+LinearSVM_baseline_threshold,0.7945,0.27600250626566414,0.47416576964477936,0.3489108910891089,0.7342741064451764,0.29194610113032915,-0.6

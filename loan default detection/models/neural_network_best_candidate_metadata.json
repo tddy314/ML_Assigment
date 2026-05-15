@@ -1,0 +1,19 @@
+{
+  "model": "NN_64_32_threshold",
+  "base_model": "NN_64_32",
+  "threshold": 0.46,
+  "min_recall_constraint": 0.3,
+  "target_col": "Default",
+  "random_state": 42,
+  "undersampling_ratio_0_to_1": 2,
+  "metrics": {
+    "model": "NN_64_32_threshold",
+    "threshold": 0.46,
+    "accuracy": 0.7993342471118073,
+    "precision": 0.29370161521552135,
+    "recall": 0.5181251053785196,
+    "f1_score": 0.3748932536293766,
+    "roc_auc": 0.7582182806925291,
+    "pr_auc": 0.3319660291811861
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model": "LinearSVM_original",
+  "target_col": "Default",
+  "random_state": 42,
+  "test_size": 0.2,
+  "sample_size": 80000,
+  "dropped_columns": [
+    "LoanID"
+  ]
+}
